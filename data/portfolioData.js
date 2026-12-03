@@ -109,7 +109,7 @@ const PORTFOLIO_DATA = {
             skills: ["Git", "GitHub", "VS Code", "Android Studio"]
         }
     ],
-    
+
     // Experience
     experience: [
         {
